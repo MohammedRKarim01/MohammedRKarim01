@@ -1,14 +1,18 @@
-### Hi, I'm Mohammed 👋
+### Hi, I'm Mohammed Karim 👋
 
-Computer Engineering student at California State University, Long Beach (CSULB). Class of 2028.
+Computer Engineering student at California State University, Long Beach (CSULB), class of 2028. I'm working toward embedded systems and firmware, with FPGA and digital design as a second focus.
 
-I'm interested in digital logic design, FPGA development, embedded systems, and the intersection of hardware and machine learning.
+**Featured project**
 
-**Currently working with:**
-- Verilog HDL on Xilinx Vivado / Digilent Nexys A7-100T FPGA
-- Python, C++, MATLAB
-- Network security fundamentals & ethical hacking concepts
+- [**All-analog line-following robot**](https://github.com/MohammedRKarim01/analog-line-follower): a line follower built only from discrete analog parts, with no microcontroller. It uses LM358 comparators with hysteresis, BJT motor drivers and NE555 PWM speed control. I drew the schematic in KiCad and simulated it in ngspice and LTspice. The repo has the full report, the debugging log and a video of the track run.
 
-**Currently learning:** Embedded systems & edge AI development.
+**What I work with**
 
-Reach me: mohammedrkarim01@gmail.com
+- **Embedded:** C on the 8051 (Keil µVision): timers, interrupts, PWM servo control and HD44780 LCDs
+- **Analog and circuits:** op-amp, BJT and 555 design, KiCad, LTspice, ngspice, oscilloscope and multimeter
+- **Digital design:** Verilog on a Digilent Nexys A7-100T in Xilinx Vivado
+- **Languages:** C, C++, Python, Verilog, MATLAB
+
+**Next up:** ESP32 firmware and edge AI.
+
+Reach me at mohammedrkarim01@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohammed-r-karim)
